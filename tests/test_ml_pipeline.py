@@ -147,3 +147,7 @@ def test_theme_preferences_persistence_and_css(tmp_path):
     assert "#F8FAFC" in light_css and "#0F172A" in light_css
     assert "#0B1120" in dark_css and "#F8FAFC" in dark_css
     assert "@media (prefers-color-scheme: dark)" in sys_css
+    for css in (light_css, dark_css, sys_css):
+        assert "stToolbarActionButtonIcon" in css
+        assert "stMainMenuButton" in css
+        assert "--toolbar-icon-filter" in css

@@ -9,6 +9,7 @@ LIGHT_TOKENS: dict[str, str] = {
     "--bg-sidebar": "#FFFFFF",
     "--bg-surface": "#FFFFFF",
     "--bg-subtle": "#F1F5F9",
+    "--header-bg": "rgba(248, 250, 252, 0.88)",
     "--text-primary": "#0F172A",
     "--text-secondary": "#475569",
     "--text-muted": "#64748B",
@@ -16,11 +17,12 @@ LIGHT_TOKENS: dict[str, str] = {
     "--border-strong": "#CBD5E1",
     "--accent-primary": "#6366F1",
     "--accent-hover": "#4F46E5",
-    "--accent-soft": "rgba(99, 102, 241, 0.10)",
-    "--accent-border": "rgba(99, 102, 241, 0.30)",
-    "--hero-bg": "linear-gradient(135deg, #FFFFFF 0%, #EEF2FF 56%, #F0FDFA 100%)",
-    "--canvas-glow-1": "rgba(99, 102, 241, 0.08)",
-    "--canvas-glow-2": "rgba(20, 184, 166, 0.07)",
+    "--accent-text": "#4F46E5",
+    "--accent-soft": "rgba(99, 102, 241, 0.09)",
+    "--accent-border": "rgba(99, 102, 241, 0.28)",
+    "--hero-bg": "linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%)",
+    "--canvas-glow-1": "rgba(99, 102, 241, 0.04)",
+    "--canvas-glow-2": "rgba(15, 23, 42, 0.02)",
     "--badge-bg": "#EEF2FF",
     "--badge-fg": "#4338CA",
     "--badge-border": "#C7D2FE",
@@ -29,19 +31,22 @@ LIGHT_TOKENS: dict[str, str] = {
     "--disclaimer-accent": "#D97706",
     "--disclaimer-text": "#78350F",
     "--rel-high-fg": "#065F46",
-    "--rel-high-bg": "#D1FAE5",
-    "--rel-high-border": "#6EE7B7",
+    "--rel-high-bg": "#ECFDF5",
+    "--rel-high-border": "#A7F3D0",
     "--rel-mod-fg": "#1E40AF",
-    "--rel-mod-bg": "#DBEAFE",
-    "--rel-mod-border": "#93C5FD",
+    "--rel-mod-bg": "#EFF6FF",
+    "--rel-mod-border": "#BFDBFE",
     "--rel-amb-fg": "#92400E",
-    "--rel-amb-bg": "#FEF3C7",
-    "--rel-amb-border": "#FCD34D",
+    "--rel-amb-bg": "#FFFBEB",
+    "--rel-amb-border": "#FDE68A",
     "--rel-low-fg": "#475569",
     "--rel-low-bg": "#F1F5F9",
     "--rel-low-border": "#CBD5E1",
-    "--shadow-sm": "0 1px 3px rgba(15, 23, 42, 0.06)",
-    "--shadow-md": "0 10px 28px rgba(15, 23, 42, 0.07)",
+    "--toolbar-icon-filter": "brightness(0) invert(0.24)",
+    "--toolbar-icon-filter-hover": "brightness(0) invert(0.06)",
+    "--card-highlight": "inset 0 1px 0 rgba(255, 255, 255, 0.8)",
+    "--shadow-sm": "0 1px 2px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.03)",
+    "--shadow-md": "0 1px 3px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.05)",
     "--color-scheme": "light",
 }
 
@@ -50,6 +55,7 @@ DARK_TOKENS: dict[str, str] = {
     "--bg-sidebar": "#111827",
     "--bg-surface": "#172033",
     "--bg-subtle": "#1E293B",
+    "--header-bg": "rgba(11, 17, 32, 0.88)",
     "--text-primary": "#F8FAFC",
     "--text-secondary": "#CBD5E1",
     "--text-muted": "#94A3B8",
@@ -57,32 +63,36 @@ DARK_TOKENS: dict[str, str] = {
     "--border-strong": "#475569",
     "--accent-primary": "#818CF8",
     "--accent-hover": "#6366F1",
-    "--accent-soft": "rgba(129, 140, 248, 0.16)",
-    "--accent-border": "rgba(129, 140, 248, 0.36)",
-    "--hero-bg": "linear-gradient(135deg, #172033 0%, #1E1B4B 58%, #0F2937 100%)",
-    "--canvas-glow-1": "rgba(129, 140, 248, 0.12)",
-    "--canvas-glow-2": "rgba(45, 212, 191, 0.08)",
+    "--accent-text": "#A5B4FC",
+    "--accent-soft": "rgba(129, 140, 248, 0.15)",
+    "--accent-border": "rgba(129, 140, 248, 0.35)",
+    "--hero-bg": "linear-gradient(160deg, #172033 0%, #131B2E 60%, #111827 100%)",
+    "--canvas-glow-1": "rgba(129, 140, 248, 0.09)",
+    "--canvas-glow-2": "rgba(56, 189, 248, 0.05)",
     "--badge-bg": "rgba(129, 140, 248, 0.16)",
     "--badge-fg": "#C7D2FE",
-    "--badge-border": "rgba(129, 140, 248, 0.36)",
+    "--badge-border": "rgba(129, 140, 248, 0.35)",
     "--disclaimer-bg": "rgba(245, 158, 11, 0.12)",
-    "--disclaimer-border": "rgba(245, 158, 11, 0.35)",
+    "--disclaimer-border": "rgba(245, 158, 11, 0.32)",
     "--disclaimer-accent": "#FBBF24",
     "--disclaimer-text": "#FDE68A",
     "--rel-high-fg": "#6EE7B7",
-    "--rel-high-bg": "rgba(16, 185, 129, 0.16)",
-    "--rel-high-border": "rgba(16, 185, 129, 0.38)",
+    "--rel-high-bg": "rgba(16, 185, 129, 0.15)",
+    "--rel-high-border": "rgba(16, 185, 129, 0.36)",
     "--rel-mod-fg": "#93C5FD",
-    "--rel-mod-bg": "rgba(59, 130, 246, 0.16)",
-    "--rel-mod-border": "rgba(59, 130, 246, 0.38)",
+    "--rel-mod-bg": "rgba(59, 130, 246, 0.15)",
+    "--rel-mod-border": "rgba(59, 130, 246, 0.36)",
     "--rel-amb-fg": "#FCD34D",
-    "--rel-amb-bg": "rgba(245, 158, 11, 0.16)",
-    "--rel-amb-border": "rgba(245, 158, 11, 0.38)",
+    "--rel-amb-bg": "rgba(245, 158, 11, 0.15)",
+    "--rel-amb-border": "rgba(245, 158, 11, 0.36)",
     "--rel-low-fg": "#CBD5E1",
     "--rel-low-bg": "#1E293B",
     "--rel-low-border": "#475569",
-    "--shadow-sm": "0 1px 3px rgba(0, 0, 0, 0.35)",
-    "--shadow-md": "0 12px 32px rgba(0, 0, 0, 0.45)",
+    "--toolbar-icon-filter": "brightness(0) invert(0.9)",
+    "--toolbar-icon-filter-hover": "brightness(0) invert(1)",
+    "--card-highlight": "inset 0 1px 0 rgba(255, 255, 255, 0.04)",
+    "--shadow-sm": "0 1px 2px rgba(0, 0, 0, 0.3)",
+    "--shadow-md": "0 10px 28px rgba(0, 0, 0, 0.42)",
     "--color-scheme": "dark",
 }
 
@@ -101,28 +111,100 @@ SHARED_COMPONENT_CSS = """
 .stApp,
 [data-testid="stAppViewContainer"] {
     background:
-        radial-gradient(circle at 12% 6%, var(--canvas-glow-1) 0%, transparent 42%),
-        radial-gradient(circle at 88% 12%, var(--canvas-glow-2) 0%, transparent 38%),
+        radial-gradient(circle at 14% 4%, var(--canvas-glow-1) 0%, transparent 40%),
+        radial-gradient(circle at 86% 10%, var(--canvas-glow-2) 0%, transparent 36%),
         var(--bg-canvas);
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     color: var(--text-primary);
 }
 
-/* Top Header Toolbar */
+/* Top Header & Streamlit Toolbar (Share, GitHub, Deploy, Main Menu, Sidebar Expand) */
 header[data-testid="stHeader"] {
-    background: transparent;
+    background: var(--header-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-subtle);
     color: var(--text-primary);
 }
 
-header[data-testid="stHeader"] button,
-header[data-testid="stHeader"] svg {
+[data-testid="stToolbar"],
+[data-testid="stToolbarActions"] {
     color: var(--text-secondary);
+}
+
+header[data-testid="stHeader"] button,
+[data-testid="stToolbar"] button,
+[data-testid="stBaseButton-header"],
+[data-testid="stBaseButton-headerNoPadding"],
+[data-testid="stMainMenuButton"],
+[data-testid="stExpandSidebarButton"] {
+    color: var(--text-secondary);
+    background-color: transparent;
+    border-radius: 8px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+header[data-testid="stHeader"] button:hover,
+[data-testid="stToolbar"] button:hover,
+[data-testid="stBaseButton-header"]:hover,
+[data-testid="stBaseButton-headerNoPadding"]:hover,
+[data-testid="stMainMenuButton"]:hover,
+[data-testid="stExpandSidebarButton"]:hover {
+    background-color: var(--bg-subtle);
+    color: var(--text-primary);
+}
+
+header[data-testid="stHeader"] button span,
+[data-testid="stToolbarActionButtonLabel"],
+[data-testid="stAppDeployButton"] span {
+    color: inherit;
+    font-weight: 600;
+}
+
+header[data-testid="stHeader"] svg,
+[data-testid="stToolbar"] svg,
+[data-testid="stMainMenuButton"] svg,
+[data-testid="stExpandSidebarButton"] svg {
+    color: inherit;
+}
+
+header[data-testid="stHeader"] svg:not([fill="none"]),
+[data-testid="stToolbar"] svg:not([fill="none"]),
+[data-testid="stMainMenuButton"] svg:not([fill="none"]),
+[data-testid="stExpandSidebarButton"] svg:not([fill="none"]) {
     fill: currentColor;
+}
+
+/* Streamlit Cloud / Host Toolbar Image Icons (div with background: url(...)) */
+[data-testid="stToolbarActionButtonIcon"] {
+    filter: var(--toolbar-icon-filter);
+    transition: filter 0.15s ease;
+}
+
+[data-testid="stToolbarActionButton"] button:hover [data-testid="stToolbarActionButtonIcon"] {
+    filter: var(--toolbar-icon-filter-hover);
+}
+
+/* Streamlit Main Menu Popover */
+[data-testid="stMainMenuPopover"],
+[data-testid="stMainMenuList"] {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-primary);
+    box-shadow: var(--shadow-md);
+}
+
+[data-testid="stMainMenuItemLabel"] {
+    color: var(--text-primary);
+}
+
+[data-testid="stMainMenuDivider"] {
+    border-color: var(--border-subtle);
 }
 
 .block-container {
     max-width: 1120px;
-    padding-top: 2.25rem;
+    padding-top: 3.75rem;
     padding-bottom: 3.5rem;
 }
 
@@ -135,35 +217,39 @@ header[data-testid="stHeader"] svg {
 .stMarkdown h2,
 .stMarkdown h3,
 .stMarkdown h4,
+[data-testid="stMarkdownContainer"] h1,
+[data-testid="stMarkdownContainer"] h2,
+[data-testid="stMarkdownContainer"] h3,
+[data-testid="stMarkdownContainer"] h4,
 .hero-title {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     color: var(--text-primary);
     letter-spacing: -0.025em;
 }
 
-.stApp h1, .stMarkdown h1 {
-    font-size: 2.25rem;
+.stApp h1, .stMarkdown h1, [data-testid="stMarkdownContainer"] h1 {
+    font-size: 2.2rem;
     font-weight: 800;
     line-height: 1.18;
     margin-bottom: 0.6rem;
 }
 
-.stApp h2, .stMarkdown h2 {
+.stApp h2, .stMarkdown h2, [data-testid="stMarkdownContainer"] h2 {
     font-size: 1.65rem;
     font-weight: 700;
     line-height: 1.25;
     margin-bottom: 0.45rem;
 }
 
-.stApp h3, .stMarkdown h3 {
-    font-size: 1.22rem;
+.stApp h3, .stMarkdown h3, [data-testid="stMarkdownContainer"] h3 {
+    font-size: 1.2rem;
     font-weight: 700;
     line-height: 1.32;
-    margin-top: 1.15rem;
+    margin-top: 1.25rem;
     margin-bottom: 0.55rem;
 }
 
-.stApp h4, .stMarkdown h4 {
+.stApp h4, .stMarkdown h4, [data-testid="stMarkdownContainer"] h4 {
     font-size: 1.04rem;
     font-weight: 700;
     line-height: 1.35;
@@ -171,6 +257,8 @@ header[data-testid="stHeader"] svg {
 
 .stMarkdown p,
 .stMarkdown li,
+[data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] li,
 [data-testid="stText"] {
     color: var(--text-secondary);
     font-size: 0.96rem;
@@ -178,7 +266,8 @@ header[data-testid="stHeader"] svg {
 }
 
 .stMarkdown strong,
-.stMarkdown b {
+.stMarkdown b,
+[data-testid="stMarkdownContainer"] strong {
     color: var(--text-primary);
     font-weight: 600;
 }
@@ -229,22 +318,38 @@ section[data-testid="stSidebar"] label {
     color: var(--text-secondary);
 }
 
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="collapsedControl"] button {
+    color: var(--text-secondary);
+    border-radius: 8px;
+}
+
+[data-testid="stSidebarCollapseButton"] button:hover,
+[data-testid="collapsedControl"] button:hover {
+    background-color: var(--bg-subtle);
+    color: var(--text-primary);
+}
+
 [data-testid="stSidebarCollapseButton"] svg,
-[data-testid="stExpandSidebarButton"] svg,
 [data-testid="collapsedControl"] svg,
 section[data-testid="stSidebar"] svg {
     color: var(--text-secondary);
+}
+
+[data-testid="stSidebarCollapseButton"] svg:not([fill="none"]),
+[data-testid="collapsedControl"] svg:not([fill="none"]),
+section[data-testid="stSidebar"] svg:not([fill="none"]) {
     fill: currentColor;
 }
 
 section[data-testid="stSidebar"] .stRadio [role="radiogroup"] {
-    gap: 0.35rem;
+    gap: 0.3rem;
 }
 
 section[data-testid="stSidebar"] .stRadio [role="radiogroup"] label {
     display: flex;
     align-items: center;
-    padding: 0.58rem 0.85rem;
+    padding: 0.56rem 0.85rem;
     border-radius: 10px;
     border: 1px solid transparent;
     background: transparent;
@@ -255,7 +360,7 @@ section[data-testid="stSidebar"] .stRadio [role="radiogroup"] label {
 section[data-testid="stSidebar"] .stRadio [role="radiogroup"] label p {
     color: var(--text-secondary);
     font-weight: 600;
-    font-size: 0.92rem;
+    font-size: 0.91rem;
     margin: 0;
 }
 
@@ -273,23 +378,8 @@ section[data-testid="stSidebar"] .stRadio [role="radiogroup"] label:has(input:ch
 }
 
 section[data-testid="stSidebar"] .stRadio [role="radiogroup"] label:has(input:checked) p {
-    color: var(--accent-primary);
+    color: var(--accent-text);
     font-weight: 700;
-}
-
-/* Segmented Control (Theme Selector) */
-section[data-testid="stSidebar"] [data-baseweb="button-group"] {
-    background-color: var(--bg-subtle);
-    border: 1px solid var(--border-subtle);
-    border-radius: 10px;
-    padding: 3px;
-}
-
-section[data-testid="stSidebar"] [data-baseweb="button-group"] button {
-    border-radius: 8px;
-    color: var(--text-secondary);
-    font-weight: 600;
-    font-size: 0.8rem;
 }
 
 /* Inputs & Selects */
@@ -329,13 +419,14 @@ section[data-testid="stSidebar"] [data-baseweb="button-group"] button {
 }
 
 [data-baseweb="select"] input,
-[data-baseweb="select"] span {
+[data-baseweb="select"] span,
+[data-baseweb="select"] svg {
     color: var(--text-primary);
 }
 
 [data-baseweb="tag"] {
     background-color: var(--accent-soft);
-    color: var(--accent-primary);
+    color: var(--accent-text);
     border: 1px solid var(--accent-border);
 }
 
@@ -344,6 +435,7 @@ section[data-testid="stSidebar"] [data-baseweb="button-group"] button {
     background-color: var(--bg-surface);
     border: 1px solid var(--border-subtle);
     color: var(--text-primary);
+    box-shadow: var(--shadow-md);
 }
 
 [role="option"] {
@@ -362,7 +454,7 @@ section[data-testid="stSidebar"] [data-baseweb="button-group"] button {
     font-size: 0.9rem;
     padding: 0.55rem 1.05rem;
     min-height: 2.5rem;
-    transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease, border-color 0.14s ease;
 }
 
 .stButton > button p,
@@ -374,17 +466,18 @@ section[data-testid="stSidebar"] [data-baseweb="button-group"] button {
 
 .stButton > button[kind="primary"],
 button[data-testid="stBaseButton-primary"] {
-    background: linear-gradient(135deg, var(--accent-primary) 0%, #4F46E5 100%);
-    border: 1px solid transparent;
+    background-color: #6366F1;
+    border: 1px solid #4F46E5;
     color: #FFFFFF;
-    box-shadow: 0 4px 14px rgba(99, 102, 241, 0.28);
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.12), 0 4px 12px rgba(99, 102, 241, 0.24);
 }
 
 .stButton > button[kind="primary"]:hover,
 button[data-testid="stBaseButton-primary"]:hover {
-    background: linear-gradient(135deg, var(--accent-hover) 0%, #4338CA 100%);
+    background-color: #4F46E5;
+    border-color: #4338CA;
     transform: translateY(-1px);
-    box-shadow: 0 6px 18px rgba(99, 102, 241, 0.36);
+    box-shadow: 0 6px 16px rgba(99, 102, 241, 0.32);
     color: #FFFFFF;
 }
 
@@ -411,7 +504,7 @@ button[data-testid="stBaseButton-secondary"]:hover,
     border: 1px solid var(--border-subtle);
     border-radius: 14px;
     padding: 0.9rem 1.05rem;
-    box-shadow: var(--shadow-sm);
+    box-shadow: var(--shadow-sm), var(--card-highlight);
 }
 
 [data-testid="stMetricLabel"],
@@ -446,7 +539,7 @@ button[data-testid="stBaseButton-secondary"]:hover,
     border: 1px solid var(--border-subtle);
     border-radius: 14px;
     overflow-x: auto;
-    box-shadow: var(--shadow-sm);
+    box-shadow: var(--shadow-sm), var(--card-highlight);
     margin-top: 0.75rem;
 }
 
@@ -482,24 +575,24 @@ button[data-testid="stBaseButton-secondary"]:hover,
     border: 1px solid var(--border-subtle);
     border-radius: 16px;
     padding: 1.4rem 1.5rem;
-    box-shadow: var(--shadow-md);
+    box-shadow: var(--shadow-md), var(--card-highlight);
     margin-bottom: 1rem;
-    animation: fadeSlideUp 0.25s ease-out;
+    animation: fadeSlideUp 0.24s ease-out;
 }
 
 .saas-card-compact {
     background: var(--bg-surface);
     border: 1px solid var(--border-subtle);
     border-radius: 14px;
-    padding: 1.1rem 1.2rem;
-    box-shadow: var(--shadow-sm);
+    padding: 1.15rem 1.25rem;
+    box-shadow: var(--shadow-sm), var(--card-highlight);
     height: 100%;
     transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
 }
 
 .saas-card-compact:hover {
     transform: translateY(-2px);
-    box-shadow: var(--shadow-md);
+    box-shadow: var(--shadow-md), var(--card-highlight);
     border-color: var(--border-strong);
 }
 
@@ -507,7 +600,7 @@ button[data-testid="stBaseButton-secondary"]:hover,
     background: var(--bg-subtle);
     border: 1px solid var(--border-subtle);
     border-radius: 12px;
-    padding: 0.8rem 0.95rem;
+    padding: 0.85rem 1rem;
 }
 
 .stat-tile-label {
@@ -527,9 +620,9 @@ button[data-testid="stBaseButton-secondary"]:hover,
 .hero-wrapper {
     background: var(--hero-bg);
     border: 1px solid var(--border-subtle);
-    border-radius: 20px;
-    padding: 2.5rem 2.3rem;
-    box-shadow: var(--shadow-md);
+    border-radius: 18px;
+    padding: 2.35rem 2.25rem;
+    box-shadow: var(--shadow-md), var(--card-highlight);
     margin-bottom: 1.5rem;
 }
 
@@ -540,7 +633,7 @@ button[data-testid="stBaseButton-secondary"]:hover,
     background: var(--badge-bg);
     color: var(--badge-fg);
     border: 1px solid var(--badge-border);
-    padding: 0.3rem 0.82rem;
+    padding: 0.28rem 0.8rem;
     border-radius: 999px;
     font-size: 0.78rem;
     font-weight: 600;
@@ -548,24 +641,22 @@ button[data-testid="stBaseButton-secondary"]:hover,
 }
 
 .hero-title {
-    font-size: 2.4rem;
+    font-size: 2.35rem;
     font-weight: 800;
     line-height: 1.16;
     color: var(--text-primary);
-    margin: 0 0 0.9rem 0;
+    margin: 0 0 0.85rem 0;
 }
 
 .hero-gradient-text {
-    background: linear-gradient(135deg, var(--accent-primary) 0%, #14B8A6 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: var(--accent-text);
 }
 
 .hero-subtitle {
-    font-size: 1.04rem;
+    font-size: 1.03rem;
     line-height: 1.62;
     color: var(--text-secondary);
-    max-width: 690px;
+    max-width: 680px;
     margin: 0;
 }
 
@@ -649,6 +740,11 @@ button[data-testid="stBaseButton-secondary"]:hover,
     line-height: 1.55;
 }
 
+.disclaimer-box strong {
+    color: var(--disclaimer-text);
+    font-weight: 700;
+}
+
 /* Empty State */
 .empty-state {
     background: var(--bg-surface);
@@ -673,7 +769,7 @@ button[data-testid="stBaseButton-secondary"]:hover,
     width: 38px;
     height: 38px;
     border-radius: 11px;
-    background: linear-gradient(135deg, var(--accent-primary) 0%, #14B8A6 100%);
+    background: #6366F1;
     color: #FFFFFF;
     display: flex;
     align-items: center;
@@ -712,7 +808,7 @@ button[data-testid="stBaseButton-secondary"]:hover,
 /* Tablet & Mobile Responsiveness */
 @media (max-width: 768px) {
     .block-container {
-        padding-top: 1.25rem;
+        padding-top: 3.4rem;
         padding-left: 0.95rem;
         padding-right: 0.95rem;
     }
