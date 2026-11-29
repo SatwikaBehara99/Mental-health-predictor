@@ -1,0 +1,137 @@
+{
+  "trained_at_utc": "2026-11-29T10:54:24.212375+00:00",
+  "dataset_samples": 440,
+  "classes": [
+    "angry",
+    "anxious",
+    "depressed",
+    "happy",
+    "love",
+    "neutral",
+    "sad"
+  ],
+  "class_distribution": {
+    "angry": 61,
+    "anxious": 61,
+    "depressed": 63,
+    "happy": 65,
+    "love": 61,
+    "neutral": 64,
+    "sad": 65
+  },
+  "best_c": 5.0,
+  "cv_folds": 5,
+  "cv_accuracy": 0.8341,
+  "cv_macro_f1": 0.834,
+  "cv_log_loss": 0.7749,
+  "per_class_metrics": {
+    "angry": {
+      "precision": 0.8103,
+      "recall": 0.7705,
+      "f1": 0.7899,
+      "support": 61
+    },
+    "anxious": {
+      "precision": 0.8333,
+      "recall": 0.9016,
+      "f1": 0.8661,
+      "support": 61
+    },
+    "depressed": {
+      "precision": 0.75,
+      "recall": 0.8095,
+      "f1": 0.7786,
+      "support": 63
+    },
+    "happy": {
+      "precision": 0.8308,
+      "recall": 0.8308,
+      "f1": 0.8308,
+      "support": 65
+    },
+    "love": {
+      "precision": 0.9508,
+      "recall": 0.9508,
+      "f1": 0.9508,
+      "support": 61
+    },
+    "neutral": {
+      "precision": 0.8485,
+      "recall": 0.875,
+      "f1": 0.8615,
+      "support": 64
+    },
+    "sad": {
+      "precision": 0.8214,
+      "recall": 0.7077,
+      "f1": 0.7603,
+      "support": 65
+    }
+  },
+  "confusion_matrix": [
+    [
+      47,
+      4,
+      5,
+      1,
+      1,
+      1,
+      2
+    ],
+    [
+      3,
+      55,
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      1,
+      4,
+      51,
+      1,
+      0,
+      4,
+      2
+    ],
+    [
+      3,
+      0,
+      2,
+      54,
+      0,
+      4,
+      2
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      58,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      2,
+      4,
+      0,
+      56,
+      1
+    ],
+    [
+      2,
+      2,
+      7,
+      5,
+      2,
+      1,
+      46
+    ]
+  ],
+  "feature_count": 7392
+}

@@ -1,93 +1,77 @@
 # 🧠 Mental Health Emotion Detector
 
-A smart and empathetic emotion detection web app that analyzes user text input to predict mental health-related emotions like **happy**, **sad**, **anxious**, **angry**, **depressed**, **love**, and **neutral**.
+An interactive, local-first emotion analysis and self-reflection web application built with **Streamlit** and **scikit-learn**. It classifies written reflections into 7 emotional states (**happy**, **love**, **sad**, **anxious**, **angry**, **depressed**, and **neutral**) with calibrated confidence scores, probability distributions, and transparent feature explanations.
 
-Built with `Streamlit`, this tool helps users reflect on their emotions while offering motivational feedback and a clean, mobile-friendly interface.
-
----
-
-## 🚀 Demo
-
-Try the live demo: [Streamlit Cloud Link Here](https://mental-health-predictor-7cnaov2v2p9q7qz3upeckx.streamlit.app/)
+> **Disclaimer:** This is an experimental educational and self-reflection tool—not a medical diagnosis or replacement for professional mental health care.
 
 ---
 
-## 🌟 Features
+## 🌟 Key Features
 
-- ✅ Emotion detection using ML (Logistic Regression + TF-IDF)
-- 🎨 Beautiful and responsive UI
-- 📊 Pie chart of emotion distribution
-- 📜 Shows history of last 5 predictions
-- ❤️ Emojis + motivational quotes per emotion
-- 🖼️ Custom background and logo support
-- 📱 Mobile-friendly design
-
----
-
-## 🧠 How It Works
-
-1. User enters a thought or feeling in text.
-2. Model vectorizes the input using `TF-IDF`.
-3. A trained classifier predicts the emotion.
-4. The app displays:
-   - Emotion with emoji
-   - Confidence %
-   - Motivational quote
-   - History + pie chart
+- **Improved Hybrid NLP Pipeline (`ml/`)**
+  - Text cleaning & normalization (smart quotes, contractions, elongated words).
+  - Lightweight typo normalization (`anxius` → `anxious`, `depresed` → `depressed`).
+  - Clause-bounded negation tagging (`not happy` → `not_happy`).
+  - Hybrid TF-IDF (`word` 1–2 grams + `char_wb` 3–5 grams) with balanced Logistic Regression.
+  - Out-of-vocabulary (OOV) & ambiguity guardrails so gibberish or unrelated text is flagged as *Insufficient Signal* instead of producing misleading confidence scores.
+  - Word-level feature attribution explaining *why* an emotion was predicted.
+- **Modern Multi-Page UI (`ui/`, `app.py`)**
+  - **Home**: Hero overview, how-it-works summary, and 7 emotion category cards.
+  - **Emotion Analyzer**: Text input with validation, sample prompts, reliability badges, probability distribution bars, and signal explanations.
+  - **History & Insights**: Persistent local JSON history (`data/history.json`), keyword search, emotion filters, Altair distribution chart, CSV export, and safe clear/delete controls.
+  - **About & Ethics**: Architecture, live cross-validation metrics (`model_metrics.json`), known limitations, and crisis/medical disclaimer.
 
 ---
 
 ## 🗂️ Project Structure
 
-Mental health predictor/
-├── app.py
-├── model.pk1
-├── vectorizer.pk1
-├── label_encoder.pk1
-├── background.jpg
+```text
+Mental-health-predictor/
+├── app.py                     # Multi-page Streamlit application
+├── train_model.py             # Stratified CV training & evaluation script
+├── mental-health.csv          # Cleaned & expanded 7-class dataset
+├── model.pk1                  # Trained LogisticRegression model
+├── vectorizer.pk1             # Hybrid FeatureUnion TF-IDF vectorizer
+├── label_encoder.pk1          # LabelEncoder for emotion classes
+├── model_metrics.json         # Stratified 5-fold CV evaluation metrics
 ├── requirements.txt
-└── README.md
+├── ml/
+│   ├── preprocess.py          # Cleaning, typo normalization, negation tagging
+│   └── predictor.py           # Inference, calibration, OOV guardrails, explainability
+├── services/
+│   └── history_store.py       # Local JSON persistence, search/filter, CSV export
+├── ui/
+│   ├── styles.py              # Design system CSS tokens & responsive styles
+│   └── components.py          # Reusable UI cards & probability bars
+└── tests/
+    ├── test_ml_pipeline.py    # ML & persistence unit tests
+    └── test_ui_app.py         # Streamlit AppTest UI flow tests
+```
 
 ---
 
-## 📦 requirements.txt
+## 🚀 Run Locally
 
-streamlit
-pandas
-scikit-learn
-joblib
-matplotlib
-Pillow
-
----
-
-## 🌐 Deployment (Streamlit Cloud)
-
-Push all files to a public GitHub repo.
-Go to streamlit.io/cloud and click "New app".
-Connect your GitHub repo.
-Set app.py as the entry file.
-Deploy!
-✅ Make sure model.pk1, vectorizer.pk1, and label_encoder.pk1 are all in the root of the repo.
-
----
-
-## 📬 Contact
-
-Want to connect or give feedback?
-
-📧 Gmail – satwikabehara99@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/satwika-behara-457578353/)  
-🐙 [GitHub](https://github.com/SatwikaBehara99)  
+1. Create and activate a virtual environment, then install dependencies:
+   ```bash
+   python -m venv .venv
+   # Windows PowerShell:
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   ```
+2. *(Optional)* Retrain and evaluate the model:
+   ```bash
+   .\.venv\Scripts\python.exe train_model.py
+   ```
+3. Launch the Streamlit application:
+   ```bash
+   .\.venv\Scripts\python.exe -m streamlit run app.py
+   ```
+4. Run unit tests:
+   ```bash
+   .\.venv\Scripts\python.exe -m pytest tests/test_ml_pipeline.py -v
+   ```
 
 ---
 
-# ❤️ Acknowledgements
-Streamlit Team
-Scikit-learn
-Mental Health Dataset
-
----
-
-#📜 License
+## 📜 License
 MIT License. Use responsibly and ethically.
